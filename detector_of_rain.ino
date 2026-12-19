@@ -2,6 +2,7 @@ const int rainPin = D5;
 const int motorPin = D6;
 const bool WET_IS_LOW = true;
 
+// motorPin is for a low-voltage bench motor driver, not a vehicle wiper circuit.
 bool readRainState() {
   int wetReadings = 0;
 
